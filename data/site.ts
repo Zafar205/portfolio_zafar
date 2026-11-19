@@ -68,7 +68,7 @@ export const site = {
   available: "Available for freelance work",
   intro: [
     "AI product engineer in Karachi. I build software for dealerships, schools and lenders, and the pipelines that ship it.",
-    "During my tenure as a full-stack engineer on a UK dealership management platform, its MRR grew from £200 to £2,400.",
+    "During my tenure as a full-stack engineer on a UK dealership management platform, Hosting cost was reduced by 90%.",
   ],
   hint: "Click the rig or press Enter to ship",
   resume: "/resume.pdf", // copied from ~/Desktop/Zafar_Resume.pdf; replace public/resume.pdf to update
@@ -162,7 +162,7 @@ export const experience: Role[] = [
     title: "Contract Full Stack Engineer",
     org: "MYDV-DMS · UK, remote",
     mark: "MV",
-    impact: "During my engineering tenure, monthly recurring revenue grew from £200 to £2,400.",
+    impact: "During my engineering tenure, hosting cost was reduced by 90% and monthly recurring revenue grew from £200 to £2,400.",
     points: [
       "Built vehicle listings, support tickets, part exchange, SoR agreements, blogs and customer pages",
       "Automated vehicle publishing to Facebook, Instagram, YouTube and TikTok",
